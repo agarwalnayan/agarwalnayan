@@ -117,15 +117,14 @@ Right now I'm building **The Gift Shelf 2.0**, exploring **interactive 3D web ex
 
 <p>
   <a href="https://github.com/agarwalnayan"><img src="https://img.shields.io/badge/GitHub-agarwalnayan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: agarwalnayan" /></a>
+  <a href="https://www.linkedin.com/in/nayan-agarwal-13a7232b6/"><img src="https://img.shields.io/badge/LinkedIn-Nayan%20Agarwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Nayan Agarwal" /></a>
   <a href="https://thegiftshelf.in"><img src="https://img.shields.io/badge/Website-thegiftshelf.in-16A34A?style=for-the-badge" alt="The Gift Shelf website" /></a>
 </p>
 
 I'm currently open to software engineering internships and full-time opportunities. If you'd like to collaborate or just talk shop, feel free to reach out.
 
 <!-- Add your other links here when ready, then delete this comment:
-- LinkedIn: https://www.linkedin.com/in/your-handle/
 - Email: your.email@example.com
-- Portfolio: https://your-portfolio.com
 - X / Twitter: https://x.com/your-handle
 -->
 
